@@ -1,0 +1,40 @@
+{
+  "v": 3,
+  "attachments": {},
+  "boards": {
+    "Main.dc.html": {
+      "expand": "fill",
+      "h": 8000,
+      "is_interactive": true,
+      "title": "Home · nova direção",
+      "w": 1440,
+      "x": 0,
+      "y": 0
+    },
+    "Contato.dc.html": {
+      "expand": "fill",
+      "h": 1000,
+      "is_interactive": true,
+      "title": "Contato · landing page",
+      "w": 1440,
+      "x": 1560,
+      "y": 0
+    }
+  },
+  "createdOnFiles": {
+    "at": "2026-11-10T19:40:00Z",
+    "v": 1
+  },
+  "designSystems": [],
+  "launch": {
+    "file": "Main.dc.html",
+    "view": "focused"
+  },
+  "notes": {},
+  "order": [
+    "Main.dc.html",
+    "Contato.dc.html"
+  ],
+  "pages": [],
+  "title": "Site Bem Medical · nova direção"
+}

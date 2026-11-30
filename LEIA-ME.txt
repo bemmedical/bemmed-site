@@ -1,0 +1,23 @@
+SITE BEM MEDICAL - pacote exportado em 30/11/2026 (versão publicada no canvas "Site Bem Medical · nova direção")
+
+COMO ABRIR
+- Descompacte a pasta e abra index.html no navegador (Chrome, Edge, Safari ou Firefox).
+- Tudo roda localmente. Só as fontes (Manrope e Inter) vêm do Google Fonts e precisam de internet.
+
+ESTRUTURA
+- index.html ......... Home
+- contato.html ....... Página de contato / formulário
+- assets/ ............ fotos, logos, vídeo de abertura e poster
+- js/ ................ motor de renderização (support.js), React 18.3.1 e Babel 7.29.0
+- fonte-design/ ...... arquivos originais do canvas (.dc.html e canvas.json), para referência
+
+PARA PUBLICAR
+- Pode subir a pasta inteira em qualquer hospedagem estática (Hostinger, Netlify, Vercel, servidor da empresa).
+- Mantenha a estrutura de pastas.
+
+PENDENTE ANTES DE IR AO AR
+- O formulário de contato valida os campos e mostra a confirmação, mas ainda não envia os dados para nenhum destino.
+  Precisa ser ligado ao formulário/CRM atual (link ou código da LP).
+- Página de Política de Privacidade.
+- Autorização de imagem das pessoas da foto do Health Meeting.
+- Recomendado: o desenvolvedor converter as páginas para HTML estático final (melhor SEO e carregamento).
